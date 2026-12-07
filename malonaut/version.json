@@ -1,0 +1,12 @@
+{
+ "skill": "book-guide-malonaut",
+ "version": "2026-12-07.2",
+ "date": "7.12.2026",
+ "file": "book-guide-malonaut-claude.zip",
+ "sha256": "42029cf4599e7d9a16fdc34fda2ec4192dd5c78bbbbc35eae969098eb60a318f",
+ "changes": [
+  "קישור לאתר הסקיל בשורות הפתיחה",
+  "מורה שכותב בערבית על בישול ואפייה: הסקיל מחפש בספר העברי ומתרגם",
+  "עדכון אוטומטי של הסקיל"
+ ]
+}
