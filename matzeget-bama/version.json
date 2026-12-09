@@ -1,0 +1,10 @@
+{
+ "skill": "matzeget-bama",
+ "version": "2026-12-10.1",
+ "date": "10.12.2026",
+ "file": "matzeget-bama.skill",
+ "sha256": "6f0ea67450cc1a52428c2d3a5b450705a234fe94191867def7deec9b43a3f99a",
+ "changes": [
+  "„מצגת במה” מתעדכן מעכשיו לבד: בתחילת כל שיחה הוא בודק אם יש גרסה חדשה (צריך שהמתג Use the internet while making files יהיה דולק)"
+ ]
+}
