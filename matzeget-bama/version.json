@@ -1,10 +1,10 @@
 {
  "skill": "matzeget-bama",
- "version": "2026-12-10.1",
+ "version": "2026-12-10.2",
  "date": "10.12.2026",
  "file": "matzeget-bama.skill",
- "sha256": "6f0ea67450cc1a52428c2d3a5b450705a234fe94191867def7deec9b43a3f99a",
+ "sha256": "c8262d7636e00f08fbd87ac5fd44532cde51b041720ad3a437a3ee1c5c1b3f0f",
  "changes": [
-  "„מצגת במה” מתעדכן מעכשיו לבד: בתחילת כל שיחה הוא בודק אם יש גרסה חדשה (צריך שהמתג Use the internet while making files יהיה דולק)"
+  "מצגת לדוגמה חדשה על מרקים (ספר הבישול, פרק 13), עם איורי מרקים חדשים ומפת אירופה בשקף המפה"
  ]
 }
